@@ -1,0 +1,22 @@
+# Large local datasets / archives (never commit raw/restricted data)
+folder1/
+data/
+**/data/
+folder2/demo/data/
+
+# Python / Jupyter / Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.key
+.pytest_cache/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+

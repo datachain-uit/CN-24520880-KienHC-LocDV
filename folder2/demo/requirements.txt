@@ -1,0 +1,7 @@
+pandas==3.0.2
+pyarrow==26.0.1
+requests==2.34.2
+beautifulsoup4==4.15.0
+huggingface-hub==1.15.0
+pytest==9.2.0
+
